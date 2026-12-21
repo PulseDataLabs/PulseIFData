@@ -78,7 +78,7 @@ def validar_cadastro(csv_path: Path) -> dict[str, Any]:
         return resultado
 
     try:
-        df = pl.read_csv(csv_path, infer_schema_length=10000)
+        df = pl.read_csv(csv_path, infer_schema_length=0)
     except Exception as e:
         resultado["status"] = "error"
         resultado["erros"].append(f"Falha ao ler {csv_path.name}: {e}")

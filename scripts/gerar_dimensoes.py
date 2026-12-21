@@ -105,7 +105,7 @@ def gerar_depara_conglomerados(data_dir: Path) -> pl.DataFrame:
         return pl.DataFrame()
 
     t0 = time.time()
-    df = pl.read_csv(cad_path, infer_schema_length=5000)
+    df = pl.read_csv(cad_path, infer_schema_length=0)
 
     col_periodo = "Data" if "Data" in df.columns else ("AnoMes" if "AnoMes" in df.columns else None)
     if not col_periodo:

@@ -66,3 +66,28 @@ def test_gerar_depara_conglomerados_identifica_tipos():
 
         apenas_prud = depara_df.filter(pl.col("cod_prud") == "C009")
         assert apenas_prud["tipo_associacao"][0] == "apenas_prudencial"
+
+
+def test_gerar_depara_conglomerados_codinst_misto_apos_5000_linhas():
+    """Garante que CodInst alfanumérico (ex: C0041856) após >5000 linhas numéricas não quebre a leitura."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        tmp_path = Path(tmpdir)
+        cad_path = tmp_path / "cadastro_ifs.csv"
+
+        n_num = 5050
+        df = pl.DataFrame({
+            "Data": ["202609"] * (n_num + 1),
+            "CodInst": [f"{10000000 + i}" for i in range(n_num)] + ["C0041856"],
+            "NomeInstituicao": ["IF NUM"] * n_num + ["ABC-BRASIL"],
+            "CodConglomeradoFinanceiro": [""] * n_num + ["C0041856"],
+            "CodConglomeradoPrudencial": [""] * n_num + ["C0080312"],
+            "CnpjInstituicaoLider": ["00068987"] * n_num + ["28195667"],
+            "Segmento": ["S5"] * n_num + ["S3"],
+        })
+        df.write_csv(cad_path)
+
+        depara_df = gerar_depara_conglomerados(tmp_path)
+        assert not depara_df.is_empty()
+        abc = depara_df.filter(pl.col("cod_fin") == "C0041856")
+        assert len(abc) == 1
+        assert abc["cod_prud"][0] == "C0080312"
