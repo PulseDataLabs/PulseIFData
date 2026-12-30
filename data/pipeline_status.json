@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-29T14:49:36.975925",
-  "elapsed_seconds": 67.0722291469574,
+  "timestamp": "2026-12-30T14:32:57.452780",
+  "elapsed_seconds": 79.98399949073792,
   "status": "success",
   "summary": {
     "total": 20,
@@ -17,129 +17,129 @@
     },
     "bacen_ifdata_cadastro": {
       "status": "success",
-      "elapsed_seconds": 5.038026571273804,
+      "elapsed_seconds": 6.186728477478027,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_conglomerados": {
       "status": "success",
-      "elapsed_seconds": 2.3799173831939697,
+      "elapsed_seconds": 3.6377604007720947,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_balancetes_bancos": {
       "status": "success",
-      "elapsed_seconds": 7.280856370925903,
+      "elapsed_seconds": 7.314650297164917,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_parcelas_capital_basileia": {
       "status": "success",
-      "elapsed_seconds": 3.6821396350860596,
+      "elapsed_seconds": 5.938720226287842,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_cambio_trimestre": {
       "status": "success",
-      "elapsed_seconds": 0.005358219146728516,
+      "elapsed_seconds": 0.0047435760498046875,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_clientes_operacoes": {
       "status": "success",
-      "elapsed_seconds": 0.4928162097930908,
+      "elapsed_seconds": 1.1111388206481934,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_instrumentos_financeiros": {
       "status": "success",
-      "elapsed_seconds": 0.7369067668914795,
+      "elapsed_seconds": 0.8578526973724365,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_indexador": {
       "status": "success",
-      "elapsed_seconds": 1.3873772621154785,
+      "elapsed_seconds": 1.7363064289093018,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_nivel_risco": {
       "status": "success",
-      "elapsed_seconds": 0.003637552261352539,
+      "elapsed_seconds": 0.004930019378662109,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_ativo": {
       "status": "success",
-      "elapsed_seconds": 4.515226602554321,
+      "elapsed_seconds": 5.520315885543823,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_pj_modalidade_prazo": {
       "status": "success",
-      "elapsed_seconds": 6.7389490604400635,
+      "elapsed_seconds": 7.604668140411377,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_pj_porte": {
       "status": "success",
-      "elapsed_seconds": 1.165994644165039,
+      "elapsed_seconds": 1.469517469406128,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_pf_modalidade_prazo": {
       "status": "success",
-      "elapsed_seconds": 4.963175296783447,
+      "elapsed_seconds": 5.849108934402466,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_regiao": {
       "status": "success",
-      "elapsed_seconds": 1.1219327449798584,
+      "elapsed_seconds": 1.2363524436950684,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_credito_pj_cnae": {
       "status": "success",
-      "elapsed_seconds": 6.809751749038696,
+      "elapsed_seconds": 7.794185161590576,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_informacoes_capital": {
       "status": "success",
-      "elapsed_seconds": 2.038991928100586,
+      "elapsed_seconds": 2.4179165363311768,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_dre": {
       "status": "success",
-      "elapsed_seconds": 9.928871393203735,
+      "elapsed_seconds": 11.412078380584717,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_resumo": {
       "status": "success",
-      "elapsed_seconds": 2.2062621116638184,
+      "elapsed_seconds": 2.33551025390625,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_segmentacao": {
       "status": "success",
-      "elapsed_seconds": 0.8968908786773682,
+      "elapsed_seconds": 1.0207273960113525,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     },
     "bacen_passivo": {
       "status": "success",
-      "elapsed_seconds": 5.678187847137451,
+      "elapsed_seconds": 6.5297839641571045,
       "error": null,
-      "timestamp": "2026-12-29T14:49:36.976144"
+      "timestamp": "2026-12-30T14:32:57.452974"
     }
   },
   "drifts": {},
   "data_quality": {
     "status": "warning",
-    "timestamp": "2026-12-29T14:51:43.299062",
+    "timestamp": "2026-12-30T14:35:35.642542",
     "total_datasets": 17,
     "passed": 5,
     "warnings": 12,
